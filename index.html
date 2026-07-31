@@ -1,0 +1,533 @@
+```html
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>VOID — Gold Gallery</title>
+
+    <meta
+        name="description"
+        content="Premium Black & Gold Image Gallery"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="nav-inner">
+
+            <a href="#" class="logo">
+                VOID<span>.</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+
+                    <li>
+                        <a href="#">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#gallery">
+                            Gallery
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            Collections
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#">
+                            About
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <a
+                href="#gallery"
+                class="nav-action"
+            >
+                Explore Gallery
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-label">
+            Visual Collection
+        </div>
+
+        <h1>
+            The Art of
+            <span>Seeing.</span>
+        </h1>
+
+        <p>
+            A curated collection of moments,
+            stories and visual experiences.
+            Discover something beautiful.
+        </p>
+
+    </section>
+
+
+    <!-- TOOLBAR -->
+    <div class="toolbar">
+
+        <div class="filters">
+
+            <button
+                class="filter active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+            <button
+                class="filter"
+                data-filter="nature"
+            >
+                Nature
+            </button>
+
+            <button
+                class="filter"
+                data-filter="portrait"
+            >
+                Portrait
+            </button>
+
+            <button
+                class="filter"
+                data-filter="architecture"
+            >
+                Architecture
+            </button>
+
+            <button
+                class="filter"
+                data-filter="art"
+            >
+                Art
+            </button>
+
+        </div>
+
+
+        <div class="search">
+
+            <span class="search-icon">
+                ⌕
+            </span>
+
+            <input
+                type="search"
+                id="search"
+                placeholder="Search gallery..."
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- GALLERY -->
+    <section
+        class="gallery"
+        id="gallery"
+    >
+
+        <article
+            class="gallery-item"
+            data-category="nature"
+            data-title="Golden Mountains"
+            data-image="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85"
+                alt="Golden Mountains"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Golden Mountains
+                </h3>
+
+                <span>
+                    Nature
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="architecture"
+            data-title="Modern Architecture"
+            data-image="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85"
+                alt="Modern Architecture"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Modern Architecture
+                </h3>
+
+                <span>
+                    Architecture
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="portrait"
+            data-title="Golden Portrait"
+            data-image="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1200&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85"
+                alt="Golden Portrait"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Golden Portrait
+                </h3>
+
+                <span>
+                    Portrait
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="nature"
+            data-title="Desert Light"
+            data-image="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=85"
+                alt="Desert Light"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Desert Light
+                </h3>
+
+                <span>
+                    Nature
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="art"
+            data-title="Abstract Gold"
+            data-image="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=900&q=85"
+                alt="Abstract Gold"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Abstract Gold
+                </h3>
+
+                <span>
+                    Art
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="architecture"
+            data-title="City Lines"
+            data-image="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85"
+                alt="City Lines"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    City Lines
+                </h3>
+
+                <span>
+                    Architecture
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="nature"
+            data-title="Forest Morning"
+            data-image="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=85"
+                alt="Forest Morning"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Forest Morning
+                </h3>
+
+                <span>
+                    Nature
+                </span>
+
+            </div>
+
+        </article>
+
+
+        <article
+            class="gallery-item"
+            data-category="portrait"
+            data-title="Classic Portrait"
+            data-image="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1200&q=90"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85"
+                alt="Classic Portrait"
+                loading="lazy"
+            >
+
+            <button class="favorite">
+                ♡
+            </button>
+
+            <div class="image-info">
+
+                <h3>
+                    Classic Portrait
+                </h3>
+
+                <span>
+                    Portrait
+                </span>
+
+            </div>
+
+        </article>
+
+    </section>
+
+
+    <!-- EMPTY -->
+    <div
+        class="empty"
+        id="empty"
+    >
+
+        <h3>
+            No images found
+        </h3>
+
+        <p>
+            Try another search or category.
+        </p>
+
+    </div>
+
+
+    <!-- LIGHTBOX -->
+    <div
+        class="lightbox"
+        id="lightbox"
+    >
+
+        <a
+            href="#"
+            class="download"
+            id="download"
+            target="_blank"
+            download
+        >
+            ↓ Download
+        </a>
+
+        <button
+            class="close"
+            id="close"
+        >
+            ×
+        </button>
+
+        <div class="lightbox-nav">
+
+            <button id="previous">
+                ‹
+            </button>
+
+            <button id="next">
+                ›
+            </button>
+
+        </div>
+
+        <img
+            src=""
+            alt=""
+            class="lightbox-image"
+            id="lightboxImage"
+        >
+
+        <div class="lightbox-info">
+
+            <h2 id="lightboxTitle">
+                Image
+            </h2>
+
+            <p id="lightboxCategory">
+                Category
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            VOID<span>.</span>
+        </div>
+
+        <p>
+            © 2026 VOID Gallery — All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
